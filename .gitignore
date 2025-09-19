@@ -1,0 +1,13 @@
+# Ignore VS Code workspace settings
+.vscode/
+
+# Python bytecode files
+backend/app/__pycache__/
+
+# Virtual environment directory
+backend/venv/
+
+# Environment variable files
+backend/.env
+
+backend/assistant.db
